@@ -1,23 +1,23 @@
 <p align="center">
-  <img src="assets/icon.png" width="160" alt="Kalem icon">
+  <img src="assets/icon.png" width="160" alt="Pentapen icon">
 </p>
 
-<h1 align="center">Kalem</h1>
+<h1 align="center">Pentapen</h1>
 
 <p align="center"><b>Write on your screen, your PDFs and your notebooks with a pen tablet.</b><br>
 Free · works offline · macOS 14+ (Apple Silicon & Intel)</p>
 
 <p align="center">
-  <a href="https://github.com/ertugrulesatcakiroglu/kalem/releases/latest/download/Kalem-1.0.dmg"><b>⬇️ Download for Mac</b></a>
+  <a href="https://github.com/ertugrulesatcakiroglu/pentapen/releases/latest/download/Pentapen-1.0.dmg"><b>⬇️ Download for Mac</b></a>
 </p>
 
 <p align="center">
-  <img src="assets/notebook.png" width="820" alt="A geometry notebook open in Kalem">
+  <img src="assets/notebook.png" width="820" alt="A geometry notebook open in Pentapen">
 </p>
 
 ---
 
-Kalem means "pen" in Turkish. It puts a small toolbar at the edge of your screen so you can write over anything, and keeps real notebooks behind it.
+Pentapen puts a small toolbar at the edge of your screen so you can write over anything, and keeps real notebooks behind it.
 
 ## On your screen
 
@@ -41,8 +41,8 @@ Kalem means "pen" in Turkish. It puts a small toolbar at the edge of your screen
 
 ## Install
 
-1. Download **Kalem-1.0.dmg** from the [latest release](https://github.com/ertugrulesatcakiroglu/kalem/releases/latest).
-2. Open it and drag **Kalem** into your Applications folder.
+1. Download **Pentapen-1.0.dmg** from the [latest release](https://github.com/ertugrulesatcakiroglu/pentapen/releases/latest).
+2. Open it and drag **Pentapen** into your Applications folder.
 3. First launch: macOS may say the app can't be verified. Go to **System Settings → Privacy & Security** and click **Open Anyway** at the bottom.
 
 Saving your screen into a notebook needs the **Screen Recording** permission. Everything else works without it.
@@ -51,8 +51,8 @@ Saving your screen into a notebook needs the **Screen Recording** permission. Ev
 
 - The app's interface is in Turkish for now.
 - Developed and tested with an XPPen Deco 640. Other pen tablets that report pressure to macOS should work too, and so do a mouse or trackpad.
-- If an XPPen pen moves the cursor but doesn't write, its driver isn't running. Kalem starts it for you when it opens.
-- Your notes stay on your Mac, in `~/Library/Application Support/Kalem`.
+- If an XPPen pen moves the cursor but doesn't write, its driver isn't running. Pentapen starts it for you when it opens.
+- Your notes stay on your Mac, in `~/Library/Application Support/Pentapen`.
 
 ## Shortcuts
 
@@ -70,8 +70,8 @@ Saving your screen into a notebook needs the **Screen Recording** permission. Ev
 
 ## Feedback
 
-Found a bug or have an idea? [Open an issue](https://github.com/ertugrulesatcakiroglu/kalem/issues).
+Found a bug or have an idea? [Open an issue](https://github.com/ertugrulesatcakiroglu/pentapen/issues).
 
 ---
 
-© 2026 eec design. All rights reserved. Kalem is free to download and use; the source code is not public. Not affiliated with XPPen.
+© 2026 eec design. All rights reserved. Pentapen is free to download and use; the source code is not public. Not affiliated with XPPen.
