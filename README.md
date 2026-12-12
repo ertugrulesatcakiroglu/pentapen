@@ -8,7 +8,7 @@
 Free · works offline · macOS 14+ (Apple Silicon & Intel)</p>
 
 <p align="center">
-  <a href="https://github.com/ertugrulesatcakiroglu/pentapen/releases/latest/download/Pentapen-1.0.dmg"><b>⬇️ Download for Mac</b></a>
+  <a href="https://github.com/ertugrulesatcakiroglu/pentapen/releases/latest/download/Pentapen-1.1.dmg"><b>⬇️ Download for Mac</b></a>
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@ Pentapen puts a small toolbar at the edge of your screen so you can write over a
 
 ## Install
 
-1. Download **Pentapen-1.0.dmg** from the [latest release](https://github.com/ertugrulesatcakiroglu/pentapen/releases/latest).
+1. Download **Pentapen-1.1.dmg** from the [latest release](https://github.com/ertugrulesatcakiroglu/pentapen/releases/latest).
 2. Open it and drag **Pentapen** into your Applications folder.
 3. First launch: macOS may say the app can't be verified. Go to **System Settings → Privacy & Security** and click **Open Anyway** at the bottom.
 
@@ -49,7 +49,7 @@ Saving your screen into a notebook needs the **Screen Recording** permission. Ev
 
 ## Good to know
 
-- The app's interface is in Turkish for now.
+- The interface is in English and Turkish. It follows your Mac's language; you can also pick one under **Pentapen → Dil / Language**.
 - Developed and tested with an XPPen Deco 640. Other pen tablets that report pressure to macOS should work too, and so do a mouse or trackpad.
 - If an XPPen pen moves the cursor but doesn't write, its driver isn't running. Pentapen starts it for you when it opens.
 - Your notes stay on your Mac, in `~/Library/Application Support/Pentapen`.
